@@ -16,6 +16,23 @@ Proyecto Spring Boot que guarda eventos y venues en memoria usando listas simple
 ```
 El servidor queda escuchando en `http://localhost:8080`.
 
+## Documentación con Swagger
+
+El proyecto incluye documentación automática de la API usando Swagger/OpenAPI. Una vez que la aplicación esté ejecutándose, puedes acceder a:
+
+- **Interfaz de Swagger UI**: 
+  - `http://localhost:8080/swagger-ui.html` (ruta principal)
+  - `http://localhost:8080/swagger-ui/index.html` (ruta alternativa)
+- **Documentación OpenAPI (JSON)**: `http://localhost:8080/v3/api-docs`
+
+Desde Swagger UI podrás:
+- Ver todos los endpoints disponibles
+- Probar los endpoints directamente desde el navegador
+- Ver los modelos de datos (DTOs)
+- Ver ejemplos de requests y responses
+
+**Nota**: Si aparece el error "failed to load API definition", asegúrate de que la aplicación esté completamente iniciada y prueba acceder directamente a `http://localhost:8080/v3/api-docs` para verificar que la documentación JSON se genera correctamente.
+
 ## Capas del proyecto
 - `dto/`: clases simples para transportar los datos de eventos y venues.
 - `controller/`: expone los endpoints REST.
